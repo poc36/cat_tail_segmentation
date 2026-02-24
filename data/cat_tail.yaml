@@ -1,0 +1,11 @@
+# Cat Tail Segmentation Dataset Configuration
+path: D:\Job\Intehros\cat_tail_segmentation_final\data  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+
+# Classes
+names:
+  0: cat_tail
+
+# Number of classes
+nc: 1
